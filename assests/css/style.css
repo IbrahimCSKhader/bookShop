@@ -1,0 +1,18 @@
+ body {
+      background-color: #b2b3b4;
+    }
+    .form-floating {
+      margin-bottom: 2rem; 
+    }
+    .options {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 1.5rem;
+    }
+    .form-box {
+      background-color: #fff;
+      padding: 2rem;
+      border-radius: 15px;
+      box-shadow: 0 9px 30px rgb(20, 17, 17);
+    }
